@@ -4,7 +4,7 @@ Gem::Specification.new do |spec|
   spec.name = "crawlora-duckduckgo"
   spec.version = Crawlora::Duckduckgo::VERSION
   spec.summary = "DuckDuckGo API client for Crawlora (6 endpoints)"
-  spec.description = "Ruby client for Crawlora's hosted DuckDuckGo API. Covers web, news, image, video, and shopping search plus query suggestions across 6 endpoints."
+  spec.description = "Ruby client for Crawlora's hosted DuckDuckGo API. Access web, news, image, video, and shopping search plus query suggestions. Requires a Crawlora API key."
   spec.authors = ["Crawlora"]
   spec.license = "MIT"
   spec.required_ruby_version = ">= 2.6"
